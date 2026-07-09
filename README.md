@@ -1,4 +1,4 @@
-# Hi there, I'm Madina! 👋
+# Hi there, I'm Abdulaziz! 👋
 
 ### 🚀 About Me
 I am a passionate tech enthusiast with a strong interest in electronics, robotics, and programming. I love building things from scratch, diving into hardware components, and continuously learning new technologies.
