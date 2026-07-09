@@ -21,5 +21,9 @@ I am a passionate tech enthusiast with a strong interest in electronics, robotic
 ---
 
 ### 🧰 Tech & Tools Stack
-- **Languages:** C++, Python, English (Advanced)
-- **Hardware & RC Gear:** Brushless DC Motors, Electronic Speed Controllers (ESC), FlySky FS-i6 Receivers, Arduino
+
+**Languages:**
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+
+**Hardware & Tools:**
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white" alt="Raspberry Pi" />
